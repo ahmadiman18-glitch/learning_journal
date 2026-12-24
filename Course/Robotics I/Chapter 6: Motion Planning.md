@@ -26,4 +26,17 @@
   3. Alternatives
   <img width="1045" height="608" alt="image" src="https://github.com/user-attachments/assets/3f4fb9a4-b6ab-42b2-a1ad-417349161c5a" />
 
-
+ ## Fundamentals of Motion Planning
+  ### Problem Statement
+  1. Configuration: a complete specification of the position of every point on the robot.
+  2. Configuration Space (C-Space): the space of all possible configurations.
+  3. Aim: Generate a trajectory from a start to a goal, while avoiding collisions
+   #### Given:
+   1. Configuration space
+   2. Start configuration
+   3. Goal configuration
+   #### Required:
+   1. Continuous trajectory with respect to constraints, quality criteria, and secondary and boundary conditions
+  ### Definitions
+  ### Concept formation
+  ### Problem Classes
