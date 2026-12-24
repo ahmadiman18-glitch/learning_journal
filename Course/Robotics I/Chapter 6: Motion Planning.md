@@ -60,8 +60,8 @@
   ### Concept formation
   1. Path Planning
   2. Motion Planning
-  3. Constraints
-     3.1 Global constraints: Limit the valid configuration space
+  3. Constraints:<br>
+     3.1 Global constraints: Limit the valid configuration space<br>
      3.2 Local constraints: Limit the transitions between configurations
   5. Complexity: PSPACE-complete problem.
   6. Complete Algorithm: finds at least one solution for a problem, or determines in finite time that no solutions exists.
