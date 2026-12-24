@@ -58,8 +58,8 @@
   <img width="913" height="446" alt="image" src="https://github.com/user-attachments/assets/75fa997f-581c-4b8e-8c9d-c74e0e3b97d0" />
 
   ### Concept formation
-  1. Path Planning
-  2. Motion Planning
+  1. Path Planning (for mobile robots)
+  2. Motion Planning (multi-body systems)
   3. Constraints:<br>
      3.1 Global constraints: Limit the valid configuration space<br>
      3.2 Local constraints: Limit the transitions between configurations
@@ -89,4 +89,54 @@
      5.1 Known: No world model<br>
      5.2 Required: Collision-free trajectory from start to goal state<br>
      5.3 Problem: Mapping
-  7.  
+
+ ## Path Planning for Mobile Robots
+  ### Graph-based
+  1. Given:<br>
+     1.1 2D world model (e.g., road map)<br>
+     1.2 Start and goal position __q<sub>start</sub>__ and __q<sub>goal</sub>__
+  2. Desired: Path from __q<sub>start</sub>__ to __q<sub>goal</sub>__
+  3. Approach:<br>
+     3.1 Construct a graph G in C space<br>
+     3.2 Map __q<sub>start</sub>__ and __q<sub>goal</sub>__ to the nearest vertices __q'<sub>start</sub>__ and __q'<sub>goal</sub>__ (nearest neighbor)<br>
+     3.3 Search for a path from __q'<sub>start</sub>__ to __q'<sub>goal</sub>__ <br>
+     3.4 Search for a path between __q<sub>start</sub>__ and __q'<sub>start</sub>__ , and between __q<sub>goal</sub>__ and __q'<sub>goal</sub>__
+     <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/350e1cfd-be42-4c0b-bc9d-9835b62eae2d" />
+  4. Steps:
+     4.1 Generation of the Graph G
+     4.2 Search in G
+
+   #### Generation of the Graph G
+   1. Retraction methods, e.g., Voronoi Diagrams
+   <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/da8bd911-bd55-4f47-a643-74d1b8e507fe" />
+   <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/406bcb42-4d22-4db0-a9fc-dc239fc52306" />
+
+   3. Visibility graph
+   <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/7b0b842e-2dd0-4429-b4bb-24ddacb7da41" />
+   <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/504ca432-2d16-4609-99cc-e53f8b3bb311" />
+   <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/18debc34-864e-4f70-8ddd-a3f465fd5968" />
+
+   4. Cell Decomposition
+   Approach:<br>
+    1. Decompose free space into cells<br>
+    2. Represent the spatial layout in adjacency graph<br>
+    3. Search optimal path from __q<sub>start</sub>__ to __q<sub>goal</sub>__<br>
+   4.1 Exact Cell Decomposition
+   <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/5f438fae-a479-48c0-adab-098398f2a6fa" />
+   <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/7cb33ed1-2a47-4065-9cbc-b0636649f3fe" />
+
+   4.2 Approximate Cell Decomposition
+   <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/b88a28a1-0d56-4b25-b94d-853db94728ca" />
+   <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/04acbad4-548e-474d-9aac-d45a8e24b58c" />
+
+   #### Search in G
+   1. Tree search:<br>
+   1.1 Representation of the configuration space as a Quadtree<br>
+   1.2 Motion Planning:<br>
+      1. Finds cells contain start and goal configuration
+      2. Connect adjacent free cells from start to goal
+      3. Collision-free path planning from start to goal
+      <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/4eb21fdb-c957-4080-a20f-861695915cf1" />
+
+   3. A*
+  ### Potential fields
