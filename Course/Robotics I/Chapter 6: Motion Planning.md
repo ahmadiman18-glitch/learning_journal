@@ -70,3 +70,23 @@
   9. Probablististically complete algorithm: finds at least one solution if it exists. It cannot determine if there is no solution.
 
   ### Problem Classes
+  1. Class a:<br>
+     1.1 Known: Complete world model, complete set of constraints<br>
+     1.2 Required: collision-free trajectory from start to goal state
+  2. Class b:<br>
+     2.1 Known: Incomplete world model, incomplete set of constraints<br>
+     2.2 Required: Collision-free trajectory from start to goal state<br>
+     2.3 Problem: Collision with unknown objects
+  3. Class c:<br>
+     3.1 Known: Time-variant world model (moving obstacles)<br>
+     3.2 Required: Collision-free trajectory from start to goal state<br>
+     3.3 Problem: Changing obstacles in time and space
+  4. Class d:<br>
+     4.1 Known: Time-variant world model
+     4.2 Required: Trajectory to moving goal
+     4.3 Problem: Changing goal states in time and space
+  5. Class e:<br>
+     5.1 Known: No world model<br>
+     5.2 Required: Collision-free trajectory from start to goal state<br>
+     5.3 Problem: Mapping
+  7.  
