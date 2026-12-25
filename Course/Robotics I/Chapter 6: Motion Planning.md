@@ -178,7 +178,18 @@
          2.2.3 Plan with adjusted roadmap
      <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/8b38b25e-daf2-4aaf-b682-d36ee71d1279" />
 
-  4. 
+  3. Distance Aware Dynamic Roadmap (DA-DRM)<br>
+     3.1 Background<br>
+     DRM searches for the shortest path which makes path often is close to obstacles. The idea of DA-DRM is considering the distance to the obstacles by doing:<br>
+      3.1.1 Define safety margin: Disable the roadmap edges and vertices in occupied voxels.<br>
+      3.1.2 Calculate the distance to obstacles for voxels that are close to obstacles.<br>
+      3.1.3 Assign higher weight to edges of the roadmap which pass through such voxels.
+      <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/0761b871-3f55-4dc4-93f3-f7edd4336f72" />
+      <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/5ff8d61b-4446-4c77-8b07-1a4347794379" />
+      <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/ea5defe0-c763-47d8-8afd-c70d4cd5b0d8" />
+
+
+
   ### Rapidly-exploring Random Trees
   ### Extensions of RRT
    #### Constrained RRT
