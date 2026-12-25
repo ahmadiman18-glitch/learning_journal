@@ -140,3 +140,30 @@
 
    ##### 4.1.2.2 A*
   ### 4.2 Potential fields
+
+ ## Motion Planning for Manipulators
+  ### Probabilistic Roadmaps (PRM)
+  1. Definition<br>
+     1.1 Multi-query in static environment<br>
+     1.2 Approximate the free space by a graph (roadmap)
+  2. PRM Algorithm<br>
+     2.1 Step 1 - Sampling: Create a collision-free graph by choosing random points (sampling)<br>
+     2.2 Step 2 - Query: Connect __q<sub>start</sub>__ and __q<sub>goal</sub>__ to the graph. Search a path from __q<sub>start</sub>__ to __q<sub>goal</sub>__ (e.g., using A*)
+     <img width="633" height="401" alt="image" src="https://github.com/user-attachments/assets/0befe182-2fea-4cc8-9930-3c21ccea37e7" />
+     <img width="1097" height="477" alt="image" src="https://github.com/user-attachments/assets/79321b7f-d053-462b-af12-b04afea5df9a" />
+
+  3. Characteristics<br>
+     3.1 Well suited for static envirnments
+     3.2 Construct the graph once with multi-query
+     3.3 Randomized approach to cunstruct the graph (probabilistic) - Avoiding exponential growth in runtime dependent on the dimension of the configuration space.
+     3.4 Strongly depends on sampling strategy
+     3.5 Not complete, as the graph only approximates the free space.
+  4. Sampling Strategies
+     <img width="1097" height="477" alt="image" src="https://github.com/user-attachments/assets/f786e28e-fd57-4c37-a37d-bb88bd98baba" />
+
+  ### Dynamic Roadmaps (DRM)
+  ### Rapidly-exploring Random Trees
+  ### Extensions of RRT
+   #### Constrained RRT
+   #### RRT*
+   #### Narrow Passages
