@@ -191,6 +191,18 @@
 
 
   ### Rapidly-exploring Random Trees
+  1. Definition
+  <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/ce5c38e8-26d3-45f6-9c57-ca3835346e2f" />
+  2. Principle
+  <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/18f96d56-0103-4aec-b27e-c46e4bdd5521" />
+  <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/2ddc3560-42cb-48ee-bdf1-0f27866c2186" />
+  3. RRT - Probabilistically Completeness<br>
+     3.1 RRTs are probabilistically complete<br>
+     3.2 Intuition: T explores uniformly in the configuration space<br>
+     3.3 The probability of a node in T to be expanded is proportional to the size of its Voronoi region. Larger Voronoi regioin are preferred for tree expansion.
+     <img width="1083" height="332" alt="image" src="https://github.com/user-attachments/assets/1507b557-8006-4c41-b901-81c0590fcb71" />
+
+  
   ### Extensions of RRT
    #### Constrained RRT
    #### RRT*
