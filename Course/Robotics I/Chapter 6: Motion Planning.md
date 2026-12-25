@@ -153,15 +153,32 @@
      <img width="1097" height="477" alt="image" src="https://github.com/user-attachments/assets/79321b7f-d053-462b-af12-b04afea5df9a" />
 
   3. Characteristics<br>
-     3.1 Well suited for static envirnments
-     3.2 Construct the graph once with multi-query
-     3.3 Randomized approach to cunstruct the graph (probabilistic) - Avoiding exponential growth in runtime dependent on the dimension of the configuration space.
-     3.4 Strongly depends on sampling strategy
+     3.1 Well suited for static envirnments<br>
+     3.2 Construct the graph once with multi-query<br>
+     3.3 Randomized approach to cunstruct the graph (probabilistic) - Avoiding exponential growth in runtime dependent on the dimension of the configuration space.<br>
+     3.4 Strongly depends on sampling strategy<br>
      3.5 Not complete, as the graph only approximates the free space.
+     
   4. Sampling Strategies
      <img width="1097" height="477" alt="image" src="https://github.com/user-attachments/assets/f786e28e-fd57-4c37-a37d-bb88bd98baba" />
 
   ### Dynamic Roadmaps (DRM)
+  1. Definition<br>
+     Multi-query for given kinematic chain
+  2. Steps<br>
+     2.1 Step 1 - Preprocessing<br>
+         2.1.1 Sampling: Create a collision-free roadmap by randomly sampling points (graph).<br>
+         2.1.2 Approximation of the workspace by voxels (cubes).<br>
+         2.1.3 Mapping voxels to roadmap (vertices and edges).<br>
+     <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/ce0a7a22-573b-4019-9ebc-cdc962c11e08" />
+
+     2.2 Step 2 - Query<br>
+         2.2.1 Identify voxels with obstacle<br>
+         2.2.2 Adjust the roadmap<br>
+         2.2.3 Plan with adjusted roadmap
+     <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/8b38b25e-daf2-4aaf-b682-d36ee71d1279" />
+
+  4. 
   ### Rapidly-exploring Random Trees
   ### Extensions of RRT
    #### Constrained RRT
