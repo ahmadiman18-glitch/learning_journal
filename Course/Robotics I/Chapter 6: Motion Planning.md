@@ -1,33 +1,33 @@
 # Motion Planning
 
- ## Motivation
+ ## 1 Motivation
  Generation of a __collision-free trajectory__ with respect to various __goals__ and __constraints__.
 
- ## Fundamentals of Trajectory Generation
-  ### Trajectory Planning
+ ## 2 Fundamentals of Trajectory Generation
+  ### 2.1 Trajectory Planning
   1. Trajectory: Mapping from time to robot configuration.
   2. Trajectory Generation: For discrete points are given, find trajectory that is continuous in time.
   3. Path: Sequence of robot configuration.
   4. Time Scaling: When are these configurations reached? 
   5. Trajectory: Combination of Path and Time Scaling.
-  ### Basic Approach for Trajectory Calculations
+  ### 2.2 Basic Approach for Trajectory Calculations
   1. Select parameterizable function (e.g., linear acceleration)
   2. Calculate acceleration, velocity, and position by integration or derivation
   3. Choose parameters to meet start and end conditions
   <img width="965" height="200" alt="image" src="https://github.com/user-attachments/assets/68c45663-2652-473d-8294-94dbf68714d5" />
 
-  ### Velocity Profiles
+  ### 2.3 Velocity Profiles
   1. Ramp profiles
   2. Sinoid profiles
 
-  ### Interpolation Types
+  ### 2.4 Interpolation Types
   1. Asynchronous PtP
   2. Synchronous PtP
   3. Alternatives
   <img width="1045" height="608" alt="image" src="https://github.com/user-attachments/assets/3f4fb9a4-b6ab-42b2-a1ad-417349161c5a" />
 
- ## Fundamentals of Motion Planning
-  ### Problem Statement
+ ## 3 Fundamentals of Motion Planning
+  ### 3.1 Problem Statement
   1. Configuration: a complete specification of the position of every point on the robot.
   2. Configuration Space (C-Space): the space of all possible configurations.
   3. Aim: Generate a trajectory from a start to a goal, while avoiding collisions
@@ -37,7 +37,7 @@
    3. Goal configuration
    #### Required:
    1. Continuous trajectory with respect to constraints, quality criteria, and secondary and boundary conditions
-  ### Definitions
+  ### 3.2 Definitions
   1. Workspace obstacle
   <img width="103" height="204" alt="image" src="https://github.com/user-attachments/assets/b60aa925-1c7b-46f1-aa83-7da82722a076" />
 
@@ -57,7 +57,7 @@
   9. Environment model: Exact, approximated
   <img width="913" height="446" alt="image" src="https://github.com/user-attachments/assets/75fa997f-581c-4b8e-8c9d-c74e0e3b97d0" />
 
-  ### Concept formation
+  ### 3.3 Concept formation
   1. Path Planning (for mobile robots)
   2. Motion Planning (multi-body systems)
   3. Constraints:<br>
@@ -90,8 +90,8 @@
      5.2 Required: Collision-free trajectory from start to goal state<br>
      5.3 Problem: Mapping
 
- ## Path Planning for Mobile Robots
-  ### Graph-based
+ ## 4 Path Planning for Mobile Robots
+  ### 4.1 Graph-based
   1. Given:<br>
      1.1 2D world model (e.g., road map)<br>
      1.2 Start and goal position __q<sub>start</sub>__ and __q<sub>goal</sub>__
@@ -106,37 +106,37 @@
      4.1 Generation of the Graph G
      4.2 Search in G
 
-   #### Generation of the Graph G
-   1. Retraction methods, e.g., Voronoi Diagrams
+   #### 4.1.1 Generation of the Graph G
+   ##### 4.1.1.1 Retraction methods, e.g., Voronoi Diagrams
    <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/da8bd911-bd55-4f47-a643-74d1b8e507fe" />
    <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/406bcb42-4d22-4db0-a9fc-dc239fc52306" />
 
-   3. Visibility graph
+   ##### 4.1.1.2 Visibility graph
    <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/7b0b842e-2dd0-4429-b4bb-24ddacb7da41" />
    <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/504ca432-2d16-4609-99cc-e53f8b3bb311" />
    <img width="1056" height="611" alt="image" src="https://github.com/user-attachments/assets/18debc34-864e-4f70-8ddd-a3f465fd5968" />
 
-   4. Cell Decomposition
+   ##### 4.1.1.3 Cell Decomposition
    Approach:<br>
     1. Decompose free space into cells<br>
     2. Represent the spatial layout in adjacency graph<br>
     3. Search optimal path from __q<sub>start</sub>__ to __q<sub>goal</sub>__<br>
-   4.1 Exact Cell Decomposition
+   ###### 1. Exact Cell Decomposition
    <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/5f438fae-a479-48c0-adab-098398f2a6fa" />
    <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/7cb33ed1-2a47-4065-9cbc-b0636649f3fe" />
 
-   4.2 Approximate Cell Decomposition
+   ###### 2. Approximate Cell Decomposition
    <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/b88a28a1-0d56-4b25-b94d-853db94728ca" />
    <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/04acbad4-548e-474d-9aac-d45a8e24b58c" />
 
-   #### Search in G
-   1. Tree search:<br>
-   1.1 Representation of the configuration space as a Quadtree<br>
-   1.2 Motion Planning:<br>
+   #### 4.1.2 Search in G
+   ##### 4.1.2.1 Tree search:<br>
+   1. Representation of the configuration space as a Quadtree<br>
+   2. Motion Planning:<br>
       1. Finds cells contain start and goal configuration
       2. Connect adjacent free cells from start to goal
       3. Collision-free path planning from start to goal
       <img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/4eb21fdb-c957-4080-a20f-861695915cf1" />
 
-   3. A*
-  ### Potential fields
+   ##### 4.1.2.2 A*
+  ### 4.2 Potential fields
