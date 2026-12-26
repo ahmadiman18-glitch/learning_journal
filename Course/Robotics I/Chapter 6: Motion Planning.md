@@ -141,8 +141,8 @@
    ##### 4.1.2.2 A*
   ### 4.2 Potential fields
 
- ## Motion Planning for Manipulators
-  ### Probabilistic Roadmaps (PRM)
+ ## 5 Motion Planning for Manipulators
+  ### 5.1 Probabilistic Roadmaps (PRM)
   1. Definition<br>
      1.1 Multi-query in static environment<br>
      1.2 Approximate the free space by a graph (roadmap)
@@ -162,7 +162,7 @@
   4. Sampling Strategies
      <img width="1097" height="477" alt="image" src="https://github.com/user-attachments/assets/f786e28e-fd57-4c37-a37d-bb88bd98baba" />
 
-  ### Dynamic Roadmaps (DRM)
+  ### 5.2 Dynamic Roadmaps (DRM)
   1. Definition<br>
      Multi-query for given kinematic chain
   2. Steps<br>
@@ -190,7 +190,7 @@
 
 
 
-  ### Rapidly-exploring Random Trees
+  ### 5.3 Rapidly-exploring Random Trees
   1. Definition
   <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/ce5c38e8-26d3-45f6-9c57-ca3835346e2f" />
   2. Principle
@@ -203,9 +203,9 @@
      <img width="1083" height="332" alt="image" src="https://github.com/user-attachments/assets/1507b557-8006-4c41-b901-81c0590fcb71" />
 
   
-  ### Extensions of RRT
-   #### Constrained RRT
-   #### RRT*
+  ### 5.4 Extensions of RRT
+   #### 5.4.1 Constrained RRT
+   #### 5.4.2 RRT*
    <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/e6308be7-dad6-42f5-81e9-fd1cdce1b6d4" />
    <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/a7390a5f-84d4-4978-b9f0-a9cbf62e035b" />
    <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/17f3ba0a-db9b-4076-942d-44c4e7e84109" />
@@ -214,4 +214,6 @@
    <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/7594cf6b-9b54-441e-96b8-e67b03e3d9b9" />
    <img width="1189" height="689" alt="image" src="https://github.com/user-attachments/assets/b934b708-6b2d-4c3c-813d-d6046eee151c" />
 
-   #### Narrow Passages
+   #### 5.4.3 Narrow Passages
+   ##### 5.4.3.1 Dynamic Domain RRT
+   ##### 5.4.3.2 Bridge Sampling
