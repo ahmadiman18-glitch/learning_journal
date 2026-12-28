@@ -69,3 +69,46 @@
 <img width="1189" height="688" alt="image" src="https://github.com/user-attachments/assets/f7e3c7d8-4ae3-44ac-a92e-c614676aa35b" />
 <img width="1189" height="688" alt="image" src="https://github.com/user-attachments/assets/6986090a-8d13-498d-b535-e1ff08d610de" />
 <img width="1189" height="688" alt="image" src="https://github.com/user-attachments/assets/e75184bc-a4b6-4d42-9d87-7758a2faf9cc" />
+
+# 4 Grasp Planning and Grasp Synthesis
+
+## 4.1 Definition of a Grasp and Algorithm of Grasp Synthesis
+
+### 4.1.1 Definition
+1. Grasp Center Point (GCP): Point on the object where Tool Center Point (TCP) should be aligned (approach point).
+2. Approach Vector: Angle at which the hand approaches the GCP (approach direction)
+3. Orientation of the wirst.
+4. Initial finger configuration (pre-shape)
+<img width="415" height="353" alt="image" src="https://github.com/user-attachments/assets/86647db4-247b-4c61-8633-0b70675cfea2" />
+
+### 4.1.2 Requirements
+1. Definition of hand kinematics
+2. Contact model (e.g., point contact with friction)
+3. Object model (usually: fully known)
+
+## 4.2 Grasp Synthesis Using Forward Planning
+
+### 4.2.1 Approach
+1. Planning in simulation
+2. Determination of GCP and approach vector
+3. The hand approaches the object until contact is detected
+4. The fingers close around the object until contact is made
+5. Evaluation of contacts: force-closure???
+
+### 4.2.2 Advantages
+1. Forward planning is similar to executing a grasp on real robot.
+
+### 4.2.3 Algorithm
+<img width="1186" height="687" alt="image" src="https://github.com/user-attachments/assets/4b59e30e-74e7-4adc-87a2-405306d76a86" />
+<img width="1186" height="687" alt="image" src="https://github.com/user-attachments/assets/791c4ed3-2fc6-4e00-9983-d7cbfa2533d0" />
+<img width="1186" height="687" alt="image" src="https://github.com/user-attachments/assets/f43b71fc-62d1-4e67-b421-7ddac97e368e" />
+
+### 4.2.4 Randomized Forward Grasp Planning
+<img width="1186" height="687" alt="image" src="https://github.com/user-attachments/assets/c998ac1a-c431-447d-9709-d44ce0d9e0dc" />
+<img width="1186" height="687" alt="image" src="https://github.com/user-attachments/assets/65f43ca6-3fbe-4a8d-98b7-ab8d994fde30" />
+<img width="1186" height="687" alt="image" src="https://github.com/user-attachments/assets/a7d99a45-6aa3-43f4-b8fc-1e0d819f6608" />
+<img width="1186" height="687" alt="image" src="https://github.com/user-attachments/assets/0f125ecd-7160-45bc-aad2-7e5077be8064" />
+
+## 4.3 Grasp Syntheses on Object Parts: Object Model
+<img width="1186" height="687" alt="image" src="https://github.com/user-attachments/assets/7fc75968-21c9-4e97-8a62-f09a801408c3" />
+
